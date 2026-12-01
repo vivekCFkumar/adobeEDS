@@ -188,4 +188,3 @@ UDEX / Figma               │                     │                  │
 - UDEX Design Tokens: `@udex/design-tokens/dist/themes/sap_glow/css_variables.css`
 - UDEX Web Components: `@udex/web-components/dist/`
 - AEM EDS Docs: https://www.aem.live/docs/
-- SAP Fiori Design Guidelines: https://experience.sap.com/fiori-design-web/
